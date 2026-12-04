@@ -27,10 +27,10 @@
           "kind": "collection",
           "paid": 79.99,
           "tax": 5.6,
-          "msrp": 159.99,
+          "msrp": 79.99,
           "market": 142,
           "market_src": "用最低值：DittoBase $142（11/27）；TCGplayer $180.55（Pokemon Wizard，日期未標）、Out of Games $177.95",
-          "note": "收據寫 Heavy Hitters Box (2025)，B&N 標半價；原價 $159.99 出處 Target／Amazon 定價；稅是整張 $10.15 按金額分的；收據抬頭 The Meridian, Pittsburgh 15206"
+          "note": "12/4 是零售再版發售日，B&N 和 Target 架上都標 $79.99，用它當原價（舊版定價 $159.99）；收據寫 Heavy Hitters Box (2025)；稅是整張 $10.15 按金額分的；收據抬頭 The Meridian, Pittsburgh 15206"
         },
         {
           "name": "30th Celebration Binder Collection",
@@ -38,10 +38,10 @@
           "kind": "collection",
           "paid": 39.99,
           "tax": 2.8,
-          "msrp": null,
+          "msrp": 39.99,
           "market": 64.08,
           "market_src": "用最低值：Out of Games $64.08（日期未標）；Pokemon Wizard $94.27（11/15）、Out of Games $89.20",
-          "note": "原價還沒查（英國建議售價 £37.99，美國推測 $39.99 未確認）；收據 UPC 0196214158672 跟一般版 196214145146 不同，可能是 B&N 版或 12/4 再版；稅是整張 $10.15 按金額分的"
+          "note": "原價用 12/4 B&N 和 Target 架上價 $39.99（英國建議售價 £37.99）；收據 UPC 0196214158672 跟一般版 196214145146 不同，可能是 12/4 再版；稅是整張 $10.15 按金額分的"
         },
         {
           "name": "Mega Forces Tin（款式未記）",

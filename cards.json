@@ -111,15 +111,16 @@
       "ref": "11/24 口述，沒有收據",
       "items": [
         {
-          "name": "30th Mini Tin（款式隨機）",
+          "name": "30th Celebration Mini Tin（Mewtwo）",
           "cat": "pokemon",
           "kind": "tin",
           "paid": 13,
           "tax": 0,
           "msrp": 9.99,
-          "market": 25.39,
-          "market_src": "每個看款式 $25–$98；用最低值 Misprint 10/23 $25.39",
-          "note": "口述含稅 $13，稅沒有拆開（paid 已含稅）；日期是 11/24 口述「今天買的」；款式還不確定"
+          "market": 21.55,
+          "market_src": "Mewtwo 款：DittoBase $21.55（11/28）；之前查的各款 $25–$98（Misprint 10/23 最低 $25.39）",
+          "note": "口述含稅 $13，稅沒有拆開（paid 已含稅）；日期是 11/24 口述「今天買的」；款式依 12/5 弟弟傳的實物照（跟 Delta Reign ETB 同一袋）判斷是 Mewtwo，對應哪一筆是推論",
+          "photo": "photos/bn-1124-mewtwo-tin.jpg"
         }
       ]
     },

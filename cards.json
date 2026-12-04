@@ -17,6 +17,26 @@
   ],
   "receipts": [
     {
+      "id": "bn-7623",
+      "date": null,
+      "store": "Barnes & Noble Shady Ave",
+      "ref": "交易 #7623",
+      "items": [
+        {
+          "name": "Lorcana Hyperia City（Chapter 14）Booster Pack",
+          "cat": "lorcana",
+          "kind": "collection",
+          "qty": 3,
+          "paid": 12.97,
+          "tax": 0.91,
+          "msrp": 17.97,
+          "market": null,
+          "market_src": "還沒查到成交價；Hot Topic 售價每包 $9.90（零售，不是二手價）",
+          "note": "每包 $5.99 ×3，B&N 會員點數折 $1.67＋$1.67＋$1.66（共 $5），實付每包約 $4.32；原價用 B&N 標價每包 $5.99；收據沒拍到日期"
+        }
+      ]
+    },
+    {
       "id": "bn-1204",
       "date": "2026-12-04",
       "store": "Barnes & Noble Shady Ave",

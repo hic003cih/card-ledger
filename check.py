@@ -1,5 +1,5 @@
 """檢查 cards.json 的格式。用法：python3 check.py（只用標準函式庫）"""
-import json, re, sys
+import json, os, re, sys
 
 CATS = {"pokemon", "nba", "lorcana", "misc"}
 KINDS = {"etb", "exbox", "upc", "bundle", "poster", "tin", "display", "collection", "blaster", "trove"}
@@ -33,6 +33,14 @@ for r in d.get("receipts", []):
             if not isinstance(it.get(f), (int, float)): errs.append(f"{tag}：{f} 要是數字")
         for f in ("msrp", "market"):
             if f in it and it[f] is not None and not isinstance(it[f], (int, float)): errs.append(f"{tag}：{f} 要是數字或 null")
+        if "photo" in it:
+            p = it["photo"]
+            if not isinstance(p, str) or not re.fullmatch(r"photos/[\w.-]+\.(jpe?g|png|webp)", p, re.I):
+                errs.append(f"{tag}：photo 要是 photos/ 下的 jpg/png/webp 檔名")
+            elif not os.path.isfile(p):
+                errs.append(f"{tag}：找不到照片 {p}")
+            elif os.path.getsize(p) > 500_000:
+                warns.append(f"{tag}：照片超過 500KB，最好縮小（長邊 800px 左右）")
         if it.get("cat") != "misc" and it.get("msrp") is None: warns.append(f"{tag}：原價還沒查")
         total += round((it.get("paid") or 0) * 100) + round((it.get("tax") or 0) * 100)
     print(f"{rid:10} {r.get('date') or '日期待補':10} {r.get('store', ''):30} ${total / 100:,.2f}")

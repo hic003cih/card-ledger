@@ -5,6 +5,8 @@
      CARDS_SRC   要讀的 cards.json 網址陣列，依序嘗試（預設 ["cards.json"]）
      CARDS_SHARE 「分享」按鈕給出的網址（預設＝目前這頁）
    商品圖是 ART 自己畫的 SVG（依 kind），不放網路照片、不畫角色或商標。
+   實物照片（12/5）：品項有 photo（repo 裡 photos/ 下的路徑，自己拍的）就顯示照片，讀不到再退回 SVG 示意圖。
+     photoURL(path) 決定照片網址：這裡直接用相對路徑；家的旅程那份改成跟 cards.json 同一個來源去讀。
    幣別（11/11）：收據原始金額是美元；預設換成台幣顯示（可切 NT$／US$，記在 localStorage cg_cur）。
    預算（11/11）：cards.json 的 funds（匯給弟弟的錢，amount／cur／date／note）加總當預算，總覽顯示「還剩多少」進度條；
    美元花費用目前匯率換成台幣比較（只是參考，實際看弟弟換匯的匯率）。
@@ -98,6 +100,12 @@ const ART = {
     <path d="M24 50h72M42 32v52M78 32v52" stroke="#E0B23A" stroke-width="3.5"/><rect x="54" y="45" width="12" height="13" rx="2" fill="#E0B23A" stroke="#5D3713" stroke-width="1.6"/>
     <path d="M60 14l7 8-7 8-7-8z" fill="#8A6CC9" stroke="#5D3713" stroke-width="1.6"/>${spark(80, 20, 4, "#E8A33A")}${spark(40, 22, 3, "#8A6CC9")}`
 };
+const photoURL = window.CARDS_PHOTO || (p => p);
+function pic(it){
+  if (!it.photo || !/^photos\/[\w.-]+\.(jpe?g|png|webp)$/i.test(it.photo)) return art(it);
+  // 照片讀不到（還沒同步、網路斷）就換回示意圖
+  return `<span class="cg-ph" data-art="${esc(art(it))}"><img src="${esc(photoURL(it.photo))}" alt="${esc(it.name)}" loading="lazy" onerror="this.parentNode.outerHTML=this.parentNode.dataset.art"></span>`;
+}
 function art(it){
   const f = ART[it.kind] || ART.collection;
   return `<svg viewBox="0 0 120 100" class="cg-art" aria-hidden="true"><ellipse cx="60" cy="88" rx="44" ry="6" fill="#5D3713" opacity=".08"/>${f()}</svg>`;
@@ -174,7 +182,7 @@ function renderShelf(c, all){
     <div class="cg-grid">${list.map(x => {
       const up = x.market != null ? ct(x.market) - ct(x.paid) : null;
       return `<button class="cg-tile" data-k="${esc(x.r.id)}-${x.i}">
-        <div class="cg-pic" style="--cc:${CATC[x.cat]}">${art(x)}${num(x.qty) > 1 ? `<i class="cg-q">×${num(x.qty)}</i>` : ""}</div>
+        <div class="cg-pic" style="--cc:${CATC[x.cat]}">${pic(x)}${num(x.qty) > 1 ? `<i class="cg-q">×${num(x.qty)}</i>` : ""}</div>
         <div class="cg-tn">${esc(x.name)}</div>
         <div class="cg-tp"><span>實付</span><b>${money(ct(x.paid))}</b></div>
         <div class="cg-tp"><span>黃牛價</span><b class="${up == null ? "q" : up >= 0 ? "g" : "cg-red"}">${x.market != null ? money(ct(x.market)) : "?"}</b></div>
@@ -187,7 +195,7 @@ function renderShelf(c, all){
           ${x.market_src ? `<p>黃牛價：${esc(x.market_src)}</p>` : ""}${x.note ? `<p>${esc(x.note)}</p>` : ""}
         </div>
       </button>`; }).join("")}</div>
-    <div class="note">點卡片看原價、上限和備註。圖是示意，不是實際商品照片。</div>`;
+    <div class="note">點卡片看原價、上限和備註。有照片的是自己拍的實物；沒照片的是示意圖。</div>`;
 }
 
 /* ── 購買紀錄 ── */

@@ -30,7 +30,8 @@
           "msrp": 79.99,
           "market": 142,
           "market_src": "用最低值：DittoBase $142（11/27）；TCGplayer $180.55（Pokemon Wizard，日期未標）、Out of Games $177.95",
-          "note": "12/4 是零售再版發售日，B&N 和 Target 架上都標 $79.99，用它當原價（舊版定價 $159.99）；收據寫 Heavy Hitters Box (2025)；稅是整張 $10.15 按金額分的；收據抬頭 The Meridian, Pittsburgh 15206"
+          "note": "12/4 是零售再版發售日，B&N 和 Target 架上都標 $79.99，用它當原價（舊版定價 $159.99）；收據寫 Heavy Hitters Box (2025)；稅是整張 $10.15 按金額分的；收據抬頭 The Meridian, Pittsburgh 15206",
+          "photo": "photos/bn-1204-hh.jpg"
         },
         {
           "name": "30th Celebration Binder Collection",
@@ -41,7 +42,8 @@
           "msrp": 39.99,
           "market": 64.08,
           "market_src": "用最低值：Out of Games $64.08（日期未標）；Pokemon Wizard $94.27（11/15）、Out of Games $89.20",
-          "note": "原價用 12/4 B&N 和 Target 架上價 $39.99（英國建議售價 £37.99）；收據 UPC 0196214158672 跟一般版 196214145146 不同，可能是 12/4 再版；稅是整張 $10.15 按金額分的"
+          "note": "原價用 12/4 B&N 和 Target 架上價 $39.99（英國建議售價 £37.99）；收據 UPC 0196214158672 跟一般版 196214145146 不同，可能是 12/4 再版；稅是整張 $10.15 按金額分的",
+          "photo": "photos/bn-1204-binder.jpg"
         },
         {
           "name": "Mega Forces Tin（款式未記）",
@@ -77,7 +79,8 @@
           "msrp": 49.99,
           "market": 104.99,
           "market_src": "用最低值：Misprint 售價 $104.99（日期未標）；Out of Games $133.04",
-          "note": "口述每盒 $61，共 2 盒，另一盒記在 az-1123；日期是 11/24 口述「今天買的」；是否含稅還不確定（稅先記 0，之後補）"
+          "note": "口述每盒 $61，共 2 盒，另一盒記在 az-1123；日期是 11/24 口述「今天買的」；是否含稅還不確定（稅先記 0，之後補）",
+          "photo": "photos/delta-reign-etb.jpg"
         }
       ]
     },
@@ -133,7 +136,8 @@
           "msrp": 49.99,
           "market": 104.99,
           "market_src": "用最低值：Misprint 售價 $104.99（日期未標）；Out of Games $133.04",
-          "note": "口述每盒 $61（2 盒中的一盒）；商品頁標價 $59.99，差額是不是稅還不確定（稅先記 0，之後補）；Amazon 自營；訂單頁品名被截斷，依盒子圖判斷是 Delta Reign ETB；預計 12/6–12/12 到貨"
+          "note": "口述每盒 $61（2 盒中的一盒）；商品頁標價 $59.99，差額是不是稅還不確定（稅先記 0，之後補）；Amazon 自營；訂單頁品名被截斷，依盒子圖判斷是 Delta Reign ETB；預計 12/6–12/12 到貨",
+          "photo": "photos/delta-reign-etb.jpg"
         }
       ]
     },
@@ -217,7 +221,8 @@
           "msrp": 49.99,
           "market": 133.04,
           "market_src": "一般 ETB 市價（Out of Games，日期未標；9/30 預購期 $133.50），發售後可能會降",
-          "note": "收據寫 S6 ETB；B&N 可能是自家版本，原價用一般 ETB 的 $49.99 計算"
+          "note": "收據寫 S6 ETB；B&N 可能是自家版本，原價用一般 ETB 的 $49.99 計算",
+          "photo": "photos/delta-reign-etb.jpg"
         },
         {
           "name": "30th Ultra-Premium Collection Day 版（Espeon ex）",

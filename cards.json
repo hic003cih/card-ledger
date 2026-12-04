@@ -32,7 +32,20 @@
           "msrp": 17.97,
           "market": null,
           "market_src": "還沒查到成交價；Hot Topic 售價每包 $9.90（零售，不是二手價）",
-          "note": "每包 $5.99 ×3，B&N 會員點數折 $1.67＋$1.67＋$1.66（共 $5），實付每包約 $4.32；原價用 B&N 標價每包 $5.99；收據沒拍到日期"
+          "note": "每包 $5.99 ×3，B&N 會員點數折 $1.67＋$1.67＋$1.66（共 $5），實付每包約 $4.32；原價用 B&N 標價每包 $5.99；收據沒拍到日期",
+          "photo": "photos/bn-7623-lorcana.jpg"
+        },
+        {
+          "name": "30th Celebration Mewtwo 贈品卡（What's Your Favorite?）",
+          "cat": "pokemon",
+          "kind": "collection",
+          "paid": 0,
+          "tax": 0,
+          "msrp": 0,
+          "market": null,
+          "market_src": "還沒查",
+          "note": "B&N 收藏卡消費滿額送的 30 週年 promo 卡（免費）；照片跟這三包 Lorcana 一起拍，所以記在這張，也可能是 12/4 那張（bn-1204）送的",
+          "photo": "photos/bn-promo-mewtwo.jpg"
         }
       ]
     },

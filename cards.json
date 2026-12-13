@@ -23,15 +23,15 @@
       "ref": "實體店補貨",
       "items": [
         {
-          "name": "30th Ultra-Premium Collection（Day 或 Night 版，收據沒寫）",
+          "name": "30th Ultra-Premium Collection Night 版",
           "cat": "pokemon",
           "kind": "upc",
           "paid": 249.99,
           "tax": 17.5,
           "msrp": 179.99,
           "market": null,
-          "market_src": "還沒查，要先知道是 Day 還是 Night 版",
-          "note": "上午 10:14；收據品名只寫 Pokémon，商品編號 361007783；Final sale, no return；PA 稅 7%；收據沒拍到分店名；原價沿用 bn-1110 的 $179.99"
+          "market_src": "Night 版市價還沒查",
+          "note": "上午 10:14；收據品名只寫 Pokémon，商品編號 361007783；Final sale, no return；PA 稅 7%；Night 版是 12/13 口述（收據沒寫）；收據沒拍到分店名；原價沿用 bn-1110 的 $179.99"
         }
       ]
     },

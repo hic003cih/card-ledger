@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-15",
+  "updated": "2026-12-22",
   "buyer": "弟弟",
   "currency": "USD",
   "rule": {
@@ -29,9 +29,9 @@
           "paid": 249.99,
           "tax": 17.5,
           "msrp": 179.99,
-          "market": null,
-          "market_src": "Night 版市價還沒查",
-          "note": "上午 10:14；收據品名只寫 Pokémon，商品編號 361007783；Final sale, no return；PA 稅 7%；Night 版是 12/13 口述（收據沒寫）；收據沒拍到分店名；原價沿用 bn-1110 的 $179.99；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
+          "market": 349.23,
+          "market_src": "TCGplayer 市價（12/21）",
+          "note": "上午 10:14；收據品名只寫 Pokémon，商品編號 361007783；Final sale, no return；PA 稅 7%；Night 版是 12/13 口述（收據沒寫）；收據沒拍到分店名；原價 $179.99 出處 ICv2；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-upc-night.jpg"
         }
       ]
@@ -50,8 +50,8 @@
           "paid": 12.97,
           "tax": 0.91,
           "msrp": 17.97,
-          "market": null,
-          "market_src": "還沒查到成交價；Hot Topic 售價每包 $9.90（零售，不是二手價）",
+          "market": 17.88,
+          "market_src": "TCGplayer 市價每包 $5.96（12/21）×3；Hot Topic 售價每包 $9.90（零售，不是二手價）",
           "note": "每包 $5.99 ×3，B&N 會員點數折 $1.67＋$1.67＋$1.66（共 $5），實付每包約 $4.32；原價用 B&N 標價每包 $5.99；收據沒拍到日期",
           "photo": "photos/bn-7623-lorcana.jpg"
         },
@@ -62,8 +62,8 @@
           "paid": 0,
           "tax": 0,
           "msrp": 0,
-          "market": null,
-          "market_src": "還沒查",
+          "market": 9.69,
+          "market_src": "TCGplayer 市價（12/21）",
           "note": "B&N 收藏卡消費滿額送的 30 週年 promo 卡（免費）；照片跟這三包 Lorcana 一起拍，所以記在這張，也可能是 12/4 那張（bn-1204）送的",
           "photo": "photos/bn-promo-mewtwo.jpg"
         }
@@ -81,8 +81,8 @@
           "paid": 79.99,
           "tax": 5.6,
           "msrp": 79.99,
-          "market": 142,
-          "market_src": "用最低值：DittoBase $142（11/27）；TCGplayer $180.55（Pokemon Wizard，日期未標）、Out of Games $177.95",
+          "market": 109.13,
+          "market_src": "TCGplayer 市價（12/21）；之前記的是 DittoBase $142（11/27）",
           "note": "12/4 是零售再版發售日，B&N 和 Target 架上都標 $79.99，用它當原價（舊版定價 $159.99）；收據寫 Heavy Hitters Box (2025)；稅是整張 $10.15 按金額分的；收據抬頭 The Meridian, Pittsburgh 15206",
           "photo": "photos/bn-1204-hh.jpg"
         },
@@ -92,10 +92,10 @@
           "kind": "collection",
           "paid": 39.99,
           "tax": 2.8,
-          "msrp": 39.99,
-          "market": 64.08,
-          "market_src": "用最低值：Out of Games $64.08（日期未標）；Pokemon Wizard $94.27（11/15）、Out of Games $89.20",
-          "note": "原價用 12/4 B&N 和 Target 架上價 $39.99（英國建議售價 £37.99）；收據 UPC 0196214158672 跟一般版 196214145146 不同，可能是 12/4 再版；稅是整張 $10.15 按金額分的",
+          "msrp": 31.99,
+          "market": 46.37,
+          "market_src": "TCGplayer 市價（12/21）；之前記的是 Out of Games 售價 $64.08（日期未標）",
+          "note": "原價 $31.99 出處 ICv2；12/4 B&N 和 Target 架上標 $39.99；收據 UPC 0196214158672 跟 TCGplayer 的一般版相同（12/22 查，不是再版）；稅是整張 $10.15 按金額分的",
           "photo": "photos/bn-1204-binder.jpg"
         },
         {
@@ -105,8 +105,8 @@
           "paid": 24.99,
           "tax": 1.75,
           "msrp": 21.99,
-          "market": null,
-          "market_src": "還沒查到成交價",
+          "market": 23.3,
+          "market_src": "TCGplayer 市價（12/21）",
           "note": "原價 $21.99 出處 PokeBeach；三款 Mega Dragonite／Darkrai／Zeraora ex，買的是 Mega Dragonite（使用者 12/5 說）；稅是整張 $10.15 按金額分的；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-mega-tin.jpg"
         },
@@ -131,8 +131,8 @@
           "paid": 61,
           "tax": 0,
           "msrp": 49.99,
-          "market": 104.99,
-          "market_src": "用最低值：Misprint 售價 $104.99（日期未標）；Out of Games $133.04",
+          "market": 67.25,
+          "market_src": "TCGplayer 市價（12/21）；11/10 是 $88.52",
           "note": "口述每盒 $61，原本共 2 盒，另一盒是 Amazon 訂單（az-1123），12/5 說已取消；日期是 11/24 口述「今天買的」；沒有收據，稅額不知道（12/13 確認），稅記 0，$61 可能已含稅",
           "photo": "photos/delta-reign-etb.jpg"
         }
@@ -151,8 +151,8 @@
           "paid": 13,
           "tax": 0,
           "msrp": 9.99,
-          "market": 21.55,
-          "market_src": "Mewtwo 款：DittoBase $21.55（11/28）；之前查的各款 $25–$98（Misprint 10/23 最低 $25.39）",
+          "market": 22.73,
+          "market_src": "Mewtwo 款：TCGplayer 市價（12/21）",
           "note": "口述含稅 $13，稅沒有拆開（paid 已含稅）；日期是 11/24 口述「今天買的」；款式依 12/5 弟弟傳的實物照（跟 Delta Reign ETB 同一袋）判斷是 Mewtwo，對應哪一筆是推論",
           "photo": "photos/bn-1124-mewtwo-tin.jpg"
         }
@@ -171,8 +171,8 @@
           "paid": 49.99,
           "tax": 3.5,
           "msrp": 49.99,
-          "market": 173.08,
-          "market_src": "TCGIndex，日期未標",
+          "market": 61.58,
+          "market_src": "TCGplayer 市價（12/21）；之前記的 TCGIndex $173.08 沒標日期",
           "note": "原價 $49.99 出處 ICv2；收據的 T 是 Trove；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-trove.jpg"
         },
@@ -197,8 +197,8 @@
           "paid": 29.99,
           "tax": 2.1,
           "msrp": 21.99,
-          "market": 95.43,
-          "market_src": "Sylveon $95.43、Greninja $108.18（Out of Games，日期未標）；不確定哪個，先用較低的",
+          "market": 43.74,
+          "market_src": "TCGplayer 市價（12/21）：Sylveon $46.67、Greninja $43.74；不確定哪個，先用較低的",
           "note": "收據只寫 EX Box 1，是 Sylveon 還是 Greninja 不確定；稅是整張 $3.36 按金額分的；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-ex-box.jpg"
         },
@@ -208,10 +208,10 @@
           "kind": "collection",
           "paid": 17.99,
           "tax": 1.26,
-          "msrp": null,
-          "market": null,
-          "market_src": "查了，但不確定是哪一系列，價格對不起來，先不填",
-          "note": "原價還沒查；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
+          "msrp": 14.99,
+          "market": 23.43,
+          "market_src": "TCGplayer 市價（12/21）：Series 1 $51.79、Series 2 $25.13、Series 3 $23.43；不確定哪一系列，先用最低的",
+          "note": "三個系列原價都是 $14.99；看盒子上是哪幾區的御三家就知道是哪一系列；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-first-partner.jpg"
         }
       ]
@@ -222,15 +222,15 @@
       "store": "Barnes & Noble Shady Ave",
       "items": [
         {
-          "name": "Pokémon 30th Anniversary Display Box（品名截斷）",
+          "name": "30th Celebration Ditto Premium Collection",
           "cat": "pokemon",
-          "kind": "display",
+          "kind": "collection",
           "paid": 49.99,
           "tax": 3.5,
-          "msrp": null,
-          "market": null,
-          "market_src": "還不知道是哪個商品，查不到",
-          "note": "收據品名被截斷，UPC 0196214158368，還沒查到是哪個商品；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
+          "msrp": 39.99,
+          "market": 79.1,
+          "market_src": "TCGplayer 市價（12/21）",
+          "note": "收據品名寫 30th Anniversary Display Box（被截斷），用 UPC 0196214158368 在 TCGplayer 對到這個商品（12/22）；原價 $39.99 出處 Bill's Archive；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-display.jpg"
         },
         {
@@ -240,8 +240,8 @@
           "paid": 59.99,
           "tax": 4.2,
           "msrp": 49.99,
-          "market": 133.04,
-          "market_src": "一般 ETB 市價（Out of Games，日期未標；9/30 預購期 $133.50），發售後可能會降",
+          "market": 67.25,
+          "market_src": "TCGplayer 市價（12/21）；11/10 是 $88.52",
           "note": "收據寫 S6 ETB；B&N 可能是自家版本，原價用一般 ETB 的 $49.99 計算",
           "photo": "photos/delta-reign-etb.jpg"
         },
@@ -252,8 +252,8 @@
           "paid": 249.99,
           "tax": 17.5,
           "msrp": 179.99,
-          "market": 373.85,
-          "market_src": "Day 版市價（11/7 查的）",
+          "market": 316.24,
+          "market_src": "Day 版 TCGplayer 市價（12/21）；11/7 查的是 $373.85",
           "note": "已確認是 Day 版；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-upc-day.jpg"
         },
@@ -316,8 +316,8 @@
           "paid": 69.94,
           "tax": 4.9,
           "msrp": 43.98,
-          "market": 203.61,
-          "market_src": "Sylveon $95.43 ＋ Greninja $108.18（Out of Games，日期未標）",
+          "market": 90.41,
+          "market_src": "TCGplayer 市價（12/21）：Sylveon $46.67 ＋ Greninja $43.74",
           "note": "Walmart 抽籤中的；總額 $74.84，稅用總額減 $69.94 算；日期用 10/14 抽籤日（推論，實際扣款日不確定）；原價 2 × $21.99；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-ex-bundle.jpg"
         }
@@ -335,8 +335,8 @@
           "paid": 66.1,
           "tax": 4.63,
           "msrp": 49.99,
-          "market": 178.28,
-          "market_src": "TCGplayer 市價（Pokemon Wizard，日期未標）",
+          "market": 119.54,
+          "market_src": "TCGplayer 市價（12/21）",
           "note": "上午 10:15；標價 $69.99，會員折 $3.89；稅是整張收據 $5.95 按金額分的；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-etb-30th.jpg"
         },
@@ -347,8 +347,8 @@
           "paid": 18.88,
           "tax": 1.32,
           "msrp": 14.99,
-          "market": 38.91,
-          "market_src": "用最低值：The Hobby Bin 10/3 $38.91；其他來源 $61–$88，沒標日期",
+          "market": 29.73,
+          "market_src": "TCGplayer 市價（12/21）",
           "note": "上午 10:15；標價 $19.99，會員折 $1.11；原價 $14.99 已由 Pokémon Center 官網確認（11/11）；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-poster.jpg"
         },
@@ -366,8 +366,8 @@
           "paid": 19.99,
           "tax": 1.4,
           "msrp": 14.99,
-          "market": 38.91,
-          "market_src": "用最低值：The Hobby Bin 10/3 $38.91；其他來源 $61–$88，沒標日期",
+          "market": 29.73,
+          "market_src": "TCGplayer 市價（12/21）",
           "note": "下午 4:56 第二張收據；原價 $14.99 已由 Pokémon Center 官網確認（11/11）；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-poster.jpg"
         },
@@ -392,8 +392,8 @@
           "paid": 69.99,
           "tax": 4.9,
           "msrp": 49.99,
-          "market": 178.28,
-          "market_src": "TCGplayer 市價（Pokemon Wizard，日期未標）；其他來源 $191–196",
+          "market": 119.54,
+          "market_src": "TCGplayer 市價（12/21）",
           "note": "收據交易 #1951 沒拍到日期，依 10/6 說的；這次順便辦了 B&N 會員；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-etb-30th.jpg"
         },
@@ -417,8 +417,8 @@
           "paid": 19.99,
           "tax": 1.4,
           "msrp": 14.99,
-          "market": 38.91,
-          "market_src": "用最低值：The Hobby Bin 10/3 $38.91；其他來源 $61–$88，沒標日期",
+          "market": 29.73,
+          "market_src": "TCGplayer 市價（12/21）",
           "note": "上午 9:21；原價 $14.99 已由 Pokémon Center 官網確認（11/11）；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-poster.jpg"
         },
@@ -430,8 +430,8 @@
           "paid": 25.98,
           "tax": 1.82,
           "msrp": 19.98,
-          "market": 50.78,
-          "market_src": "每個看款式 $25–$98；用最低值 Misprint 10/23 $25.39 ×2",
+          "market": 43.78,
+          "market_src": "每個看款式 $21.89–$24.25（TCGplayer 市價 12/21）；用最低的 $21.89 ×2",
           "note": "每個 $12.99；原價每個 $9.99 已由 Pokémon Center 官網確認（11/11），上限每個 $12.49；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-mini-tin.jpg"
         }

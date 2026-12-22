@@ -186,32 +186,32 @@
     },
     {
       "id": "bn-3378",
-      "date": null,
+      "date": "2026-10-20",
       "store": "Barnes & Noble Shady Ave",
       "ref": "交易 #3378",
       "items": [
         {
-          "name": "30th Anniversary EX Box 1（2026）",
+          "name": "30th Celebration Sylveon ex Box",
           "cat": "pokemon",
           "kind": "exbox",
           "paid": 29.99,
           "tax": 2.1,
           "msrp": 21.99,
-          "market": 43.74,
-          "market_src": "TCGplayer 市價（12/21）：Sylveon $46.67、Greninja $43.74；不確定哪個，先用較低的",
-          "note": "收據只寫 EX Box 1，是 Sylveon 還是 Greninja 不確定；稅是整張 $3.36 按金額分的；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
+          "market": 46.67,
+          "market_src": "TCGplayer 市價（12/21）",
+          "note": "收據寫 EX Box 1，10/20 拍的照片是 Sylveon ex Box；稅是整張 $3.36 按金額分的；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-ex-box.jpg"
         },
         {
-          "name": "First Partner Illustration Collection",
+          "name": "First Partner Illustration Collection Series 3",
           "cat": "pokemon",
           "kind": "collection",
           "paid": 17.99,
           "tax": 1.26,
           "msrp": 14.99,
           "market": 23.43,
-          "market_src": "TCGplayer 市價（12/21）：Series 1 $51.79、Series 2 $25.13、Series 3 $23.43；不確定哪一系列，先用最低的",
-          "note": "三個系列原價都是 $14.99；看盒子上是哪幾區的御三家就知道是哪一系列；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
+          "market_src": "TCGplayer 市價（12/21）",
+          "note": "10/20 拍的照片是 Series 3（豐緣、卡洛斯、帕底亞）；圖片是 Claude 畫的動畫風示意圖（原創，不是實物照）",
           "photo": "photos/art-first-partner.jpg"
         }
       ]

@@ -1,5 +1,5 @@
 """檢查 cards.json 的格式。用法：python3 check.py（只用標準函式庫）"""
-import json, os, re, sys
+import datetime, json, os, re, sys
 
 CATS = {"pokemon", "nba", "lorcana", "misc"}
 KINDS = {"etb", "exbox", "upc", "bundle", "poster", "tin", "display", "collection", "blaster", "trove"}
@@ -23,6 +23,10 @@ for r in d.get("receipts", []):
     if r.get("date") is None and not r.get("ref"):
         warns.append(f"{rid}：沒有日期，最好在 ref 寫交易號")
     if not r.get("store"): errs.append(f"{rid}：少了 store")
+    if re.search(r"(?<!\d)[3-6](?:[ -]?\d){14,15}(?!\d)", json.dumps(r, ensure_ascii=False)): errs.append(f"{rid}：有 15 到 16 位數字，看起來是卡號，這個 repo 是公開的")
+    try:
+        if r.get("date") and datetime.date.fromisoformat(str(r["date"])) > datetime.date.today(): errs.append(f"{rid}：date 在未來")
+    except ValueError: errs.append(f"{rid}：date 不是真的日期")
     total = 0
     for i, it in enumerate(r.get("items", [])):
         tag = f"{rid} 第 {i + 1} 項（{it.get('name', '?')}）"
@@ -31,6 +35,10 @@ for r in d.get("receipts", []):
         if it.get("cat") != "misc" and it.get("kind") not in KINDS: errs.append(f"{tag}：kind 要是 {sorted(KINDS)}")
         for f in ("paid", "tax"):
             if not isinstance(it.get(f), (int, float)): errs.append(f"{tag}：{f} 要是數字")
+        for f in ("paid", "tax", "msrp", "market"):
+            if isinstance(it.get(f), (int, float)) and it[f] < 0: errs.append(f"{tag}：{f} 不能是負數")
+        if isinstance(it.get("market"), (int, float)) and not it.get("market_src"): errs.append(f"{tag}：有 market 就要有 market_src")
+        if isinstance(it.get("market"), (int, float)) and isinstance(it.get("msrp"), (int, float)) and 0 < 3 * it["msrp"] < it["market"]: warns.append(f"{tag}：market 超過原價 3 倍，再查一次")
         for f in ("msrp", "market"):
             if f in it and it[f] is not None and not isinstance(it[f], (int, float)): errs.append(f"{tag}：{f} 要是數字或 null")
         if "photo" in it:
